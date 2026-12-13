@@ -39,8 +39,7 @@
 
 ### Блок-схемы
 
-<img width="1447" height="3027" alt="arr" src="https://github.com/user-attachments/assets/e372a853-4d07-473a-a003-466f40734972" />
-
+<img width="1447" height="3027" alt="arra" src="https://github.com/user-attachments/assets/57814cbb-827f-440b-abc2-2b0b021ead8b" />
 
 ## Результаты работы программы
 
